@@ -6,16 +6,14 @@
   <code>Python</code> &nbsp; <code>SQL</code> &nbsp; <code>MySQL</code> &nbsp; <code>HTML</code> &nbsp; <code>CSS</code>
 </p>
 
-He creado bots de Discord con ayuda de IA. Ahora estoy retomando Python y quiero aplicar lo que sé de bases de datos a un problema cotidiano de los pequeños negocios.
+Me encanta la tecnología. Cuando me toca hacer lo mismo varias veces, siempre termino preguntándome **«¿Cómo podría hacer esto más fácil?»**
 
-### ¿Por qué registrar una venta dos veces?
+Me gusta crear sistemas sencillos que nos ayuden a tener todo bajo control, ser más productivos y dejar tiempo para otras cosas. Incluso cuando algo ya funciona, me fascina encontrar la forma de mejorarlo.
 
-Me interesa que una tienda pueda confirmar un pago y actualizar su inventario en un solo paso. El reto que quiero resolver es que, si el aviso de pago llega dos veces, **el inventario se descuente una sola vez**.
+### Lo que me gustaría construir
 
-| Área | Qué quiero aprender |
-| --- | --- |
-| Backend | Conectar ventas, pagos e inventario mediante APIs. |
-| Automatización | Avisar cuando queden pocas unidades de un producto. |
-| IA aplicada | Responder «¿Qué debo reponer esta semana?» con datos de ventas y existencias. |
+Imagina una tienda donde, al confirmar una venta, el inventario se actualiza solo. Si queda poco de algún producto, llega un aviso. Así, quien atiende puede dedicarle más tiempo al cliente y menos a revisar planillas.
+
+Por eso me interesan el **backend**, la **automatización** y la **inteligencia artificial**. Quiero aprender a conectar sistemas para que trabajen juntos y nos ahorren tareas repetitivas.
 
 Estoy buscando mi primera oportunidad como **desarrollador junior**.
