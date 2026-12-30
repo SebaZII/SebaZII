@@ -1,13 +1,13 @@
-<h1 align="center">Desarrollador de software 👋</h1>
+<h1 align="center">Desarrollador de software</h1>
 <p align="center">Backend · APIs · Automatización</p>
 
-Me encanta la tecnología y tengo una costumbre. Cuando algo ya funciona, igual me pregunto **«¿Y si lo hacemos más fácil?»**
+Me encanta la tecnología y siempre estoy pensando en cómo hacer más fáciles las cosas que hago a diario. Incluso cuando algo funciona bien, me queda la curiosidad de saber si podría hacerlo en menos pasos.
 
-Si para registrar una venta hay que abrir tres pestañas y copiar el mismo dato dos veces, ya estoy pensando en cómo conectar esos sistemas. Me gusta que una sola acción actualice el inventario y avise si queda poco de algún producto. Así tenemos todo bajo control y nos queda tiempo para otras cosas.
+Si tengo que abrir tres pestañas para copiar el mismo dato de un lado a otro, ya estoy pensando en cómo conectar esos sistemas. **Esa es la parte que más disfruto de programar.** Me gusta tener todo bajo control sin tener que estar pendiente de cada detalle y que nos quede tiempo para otras cosas.
 
-También me da curiosidad la **IA**, sobre todo para hacerle preguntas a una base de datos como se las haría a un compañero. Por ejemplo, «¿qué se nos está acabando esta semana?».
+También me interesa la **inteligencia artificial**. Me da curiosidad cómo combinarla con las bases de datos para poder preguntar, por ejemplo, «¿qué productos se están agotando esta semana?» y obtener una respuesta sin revisar el inventario fila por fila.
 
-## 🧰 Tecnologías que he usado
+## Tecnologías que he usado
 
 <p>
   <strong>Backend y datos</strong><br>
@@ -20,7 +20,3 @@ También me da curiosidad la **IA**, sobre todo para hacerle preguntas a una bas
   <img src="https://skillicons.dev/icons?i=js,ts,html,css" alt="JavaScript, TypeScript, HTML y CSS" height="44"><br>
   JavaScript · TypeScript · HTML · CSS
 </p>
-
-## 🤝 ¿Trabajamos juntos?
-
-Me gustaría sumarme a un equipo donde pueda aportar ideas, escribir código y aprender de otros desarrolladores. También estoy abierto a proyectos independientes, sobre todo si hay alguna tarea repetitiva que podamos automatizar.
