@@ -1,20 +1,26 @@
-<h1 align="center">Desarrollador de software</h1>
-<p align="center"><strong>Backend · Integración de APIs · Automatización</strong></p>
+<h1 align="center">Desarrollador de software 👋</h1>
+<p align="center">Backend · APIs · Automatización</p>
 
-Me encanta encontrar formas de hacer más fácil el trabajo de todos los días. Si alguien tiene que copiar el mismo dato de un sistema a otro, mi primera pregunta es **¿cómo podemos conectar los dos?**
+Me encanta la tecnología y tengo una costumbre. Cuando algo ya funciona, igual me pregunto **«¿Y si lo hacemos más fácil?»**
 
-Me gusta crear sistemas que nos permitan saber qué está pasando, qué necesita atención y qué podemos dejar en automático. Incluso cuando algo ya funciona, disfruto buscar una forma más sencilla de hacerlo.
+Si para registrar una venta hay que abrir tres pestañas y copiar el mismo dato dos veces, ya estoy pensando en cómo conectar esos sistemas. Me gusta que una sola acción actualice el inventario y avise si queda poco de algún producto. Así tenemos todo bajo control y nos queda tiempo para otras cosas.
 
-## Tecnologías con las que he trabajado
+También me da curiosidad la **IA**, sobre todo para hacerle preguntas a una base de datos como se las haría a un compañero. Por ejemplo, «¿qué se nos está acabando esta semana?».
 
-| Área | Herramientas y experiencia |
-| :--- | :--- |
-| Backend e integración | Python, Node.js y consumo de APIs |
-| Desarrollo web | JavaScript, TypeScript, HTML y CSS |
-| Bases de datos | MySQL y consultas SQL |
+## 🧰 Tecnologías que he usado
 
-## Una venta, un solo registro
+<p>
+  <strong>Backend y datos</strong><br>
+  <img src="https://skillicons.dev/icons?i=python,nodejs,mysql" alt="Python, Node.js y MySQL" height="44"><br>
+  Python · Node.js · MySQL · SQL · Consumo de APIs
+</p>
 
-En una tienda, confirmar una venta debería bastar para actualizar el inventario. Si quedan pocas unidades, el sistema puede avisar a quien hace los pedidos. Así, el equipo sabe qué reponer sin revisar una planilla después de cada venta.
+<p>
+  <strong>Desarrollo web</strong><br>
+  <img src="https://skillicons.dev/icons?i=js,ts,html,css" alt="JavaScript, TypeScript, HTML y CSS" height="44"><br>
+  JavaScript · TypeScript · HTML · CSS
+</p>
 
-Ese es el tipo de problema que me interesa resolver con software. También me interesa aplicar **inteligencia artificial** para que consultar los datos del negocio sea tan sencillo como preguntar «¿Qué productos se están agotando más rápido esta semana?».
+## 🤝 ¿Trabajamos juntos?
+
+Me gustaría sumarme a un equipo donde pueda aportar ideas, escribir código y aprender de otros desarrolladores. También estoy abierto a proyectos independientes, sobre todo si hay alguna tarea repetitiva que podamos automatizar.
