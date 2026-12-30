@@ -1,19 +1,20 @@
-<h1 align="center">Hola, soy SebaZII 👋</h1>
+<h1 align="center">Desarrollador de software</h1>
+<p align="center"><strong>Backend · Integración de APIs · Automatización</strong></p>
 
-<p align="center"><strong>Desarrollador junior · Backend y automatización</strong></p>
+Me encanta encontrar formas de hacer más fácil el trabajo de todos los días. Si alguien tiene que copiar el mismo dato de un sistema a otro, mi primera pregunta es **¿cómo podemos conectar los dos?**
 
-<p align="center">
-  <code>Python</code> &nbsp; <code>SQL</code> &nbsp; <code>MySQL</code> &nbsp; <code>HTML</code> &nbsp; <code>CSS</code>
-</p>
+Me gusta crear sistemas que nos permitan saber qué está pasando, qué necesita atención y qué podemos dejar en automático. Incluso cuando algo ya funciona, disfruto buscar una forma más sencilla de hacerlo.
 
-Me encanta la tecnología. Cuando me toca hacer lo mismo varias veces, siempre termino preguntándome **«¿Cómo podría hacer esto más fácil?»**
+## Tecnologías con las que he trabajado
 
-Me gusta crear sistemas sencillos que nos ayuden a tener todo bajo control, ser más productivos y dejar tiempo para otras cosas. Incluso cuando algo ya funciona, me fascina encontrar la forma de mejorarlo.
+| Área | Herramientas y experiencia |
+| :--- | :--- |
+| Backend e integración | Python, Node.js y consumo de APIs |
+| Desarrollo web | JavaScript, TypeScript, HTML y CSS |
+| Bases de datos | MySQL y consultas SQL |
 
-### Lo que me gustaría construir
+## Una venta, un solo registro
 
-Imagina una tienda donde, al confirmar una venta, el inventario se actualiza solo. Si queda poco de algún producto, llega un aviso. Así, quien atiende puede dedicarle más tiempo al cliente y menos a revisar planillas.
+En una tienda, confirmar una venta debería bastar para actualizar el inventario. Si quedan pocas unidades, el sistema puede avisar a quien hace los pedidos. Así, el equipo sabe qué reponer sin revisar una planilla después de cada venta.
 
-Por eso me interesan el **backend**, la **automatización** y la **inteligencia artificial**. Quiero aprender a conectar sistemas para que trabajen juntos y nos ahorren tareas repetitivas.
-
-Estoy buscando mi primera oportunidad como **desarrollador junior**.
+Ese es el tipo de problema que me interesa resolver con software. También me interesa aplicar **inteligencia artificial** para que consultar los datos del negocio sea tan sencillo como preguntar «¿Qué productos se están agotando más rápido esta semana?».
